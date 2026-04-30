@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (if you later add tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if you add scripts)
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Build artifacts (if you add a demo app later)
+dist/
+build/
+*.o
+*.a
+*.so
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
